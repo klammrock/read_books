@@ -1,5 +1,10 @@
 # read books
 
+## Ариндам Банерджи - Pythonic AI: руководство для начинающих по созданию приложений искусственного интеллекта на Python
+2026, 528 pages, reading period: 09.08.26 - 11.12.26\
+<img src="./covers/pythonic_ai.jpg" alt="Pythonic AI logo" height="500"/>
+<br />
+
 ## Ариан, Аби - LLMOps: Управление большими языковыми моделями
 2026, 320 pages, reading period: 21.09.26 - 12.11.26\
 <img src="./covers/llmops.jpg" alt="LLMOps logo" height="500"/>
